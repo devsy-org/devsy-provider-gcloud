@@ -24,12 +24,18 @@ Be aware that authentication is obtained using `gcloud` CLI tool, take a look
 [here](https://developers.google.com/accounts/docs/application-default-credentials)
 for more information.
 
+### Logging
+
+Provider diagnostics are written to stderr as JSON by default. Set `DEVSY_LOG_LEVEL` to `error`, `warn`, `info`, `debug`, or `trace`. The standalone default is `info`. Devsy supplies its effective level when it starts the provider. When `DEVSY_LOG_LEVEL` is unset, `DEVSY_DEBUG=true` selects `debug`.
+
+Set `DEVSY_LOG_FORMAT` to `json`, `text`, `plain`, or `logfmt` to select a format. The default and `auto` use JSON for provider diagnostics. Level and format values are case insensitive. Invalid values stop the command before it accesses Google Cloud.
+
 ### Creating your first workspace with gcloud
 
 After the initial setup, just use:
 
 ```sh
-devsy up .
+devsy workspace up .
 ```
 
 You'll need to wait for the machine and workspace setup.
@@ -49,3 +55,4 @@ This provider has the following options:
 | SUBNETWORK     | false    | The subnetwork id to use.                                      |                                                      |
 | TAG            | false    | A tag to attach to the instance.                               | devsy                                                |
 | SERVICE_ACCOUNT| false    | A service account to attach to instance                        |                                                      |
+| PUBLIC_IP_ENABLED | false | Use a public ip to access the instance.                        | true                                                 |

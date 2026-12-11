@@ -5,6 +5,7 @@ import (
 	"os"
 	"os/exec"
 
+	"github.com/devsy-org/devsy/logging"
 	"github.com/devsy-org/devsy/pkg/log"
 	"github.com/spf13/cobra"
 	"golang.org/x/crypto/ssh"
@@ -19,17 +20,40 @@ func NewRootCmd() *cobra.Command {
 		SilenceUsage:  true,
 
 		PersistentPreRunE: func(cobraCmd *cobra.Command, args []string) error {
-			cfg := log.Config{Verbosity: 1}
-			if os.Getenv("DEVSY_DEBUG") == "true" {
-				cfg.Debug = true
+			config, invalid := logging.ResolveProvider(
+				logLevelFromEnv(),
+				os.Getenv("DEVSY_LOG_FORMAT"),
+			)
+			if invalid.Level {
+				return errors.New("invalid DEVSY_LOG_LEVEL")
 			}
-			log.Init(cfg)
+			if invalid.Format {
+				return errors.New("invalid DEVSY_LOG_FORMAT")
+			}
+
+			log.Init(
+				log.Config{
+					Level:        logging.LevelName(config.Level),
+					DefaultLevel: log.LevelInfoName,
+					Format:       string(config.Format),
+				},
+			)
 
 			return nil
 		},
 	}
 
 	return gcloudCmd
+}
+
+// logLevelFromEnv keeps the pre-rollout DEVSY_DEBUG=true switch working, since Core
+// still exports it to providers. An explicit DEVSY_LOG_LEVEL always wins.
+func logLevelFromEnv() string {
+	level := os.Getenv("DEVSY_LOG_LEVEL")
+	if level == "" && os.Getenv("DEVSY_DEBUG") == "true" {
+		return log.LevelDebugName
+	}
+	return level
 }
 
 // Execute adds all child commands to the root command and sets flags appropriately.

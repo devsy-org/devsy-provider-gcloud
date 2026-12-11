@@ -1,5 +1,201 @@
 # Changelog
 
+## [1.2.27](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.26...v1.2.27) (2026-08-12)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.293.0 ([#90](https://github.com/devsy-org/devsy-provider-gcloud/issues/90)) ([ed13543](https://github.com/devsy-org/devsy-provider-gcloud/commit/ed1354391b8f3af5b4303c82bf371aa3c44a4369))
+
+## [1.2.26](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.25...v1.2.26) (2026-08-12)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/crypto to v0.55.0 ([#88](https://github.com/devsy-org/devsy-provider-gcloud/issues/88)) ([7186387](https://github.com/devsy-org/devsy-provider-gcloud/commit/71863877272b5e2629fd37eb4466330ccc3d32c8))
+
+## [1.2.25](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.24...v1.2.25) (2026-08-09)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.15.0 ([#86](https://github.com/devsy-org/devsy-provider-gcloud/issues/86)) ([0bff0bb](https://github.com/devsy-org/devsy-provider-gcloud/commit/0bff0bb699278c826ac8b643b2d1feae6b5206ce))
+
+## [1.2.24](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.23...v1.2.24) (2026-08-07)
+
+
+### Bug Fixes
+
+* **deps:** update module cloud.google.com/go/compute to v1.66.0 ([#83](https://github.com/devsy-org/devsy-provider-gcloud/issues/83)) ([807eaed](https://github.com/devsy-org/devsy-provider-gcloud/commit/807eaedf67e1002e53035d3885d13200537bbfa9))
+
+## [1.2.23](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.22...v1.2.23) (2026-08-04)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.292.0 ([#81](https://github.com/devsy-org/devsy-provider-gcloud/issues/81)) ([5fa8045](https://github.com/devsy-org/devsy-provider-gcloud/commit/5fa8045a3a6d4c8bd09d58b82abb9e14c63e0629))
+
+## [1.2.22](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.21...v1.2.22) (2026-08-04)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.14.1 ([#79](https://github.com/devsy-org/devsy-provider-gcloud/issues/79)) ([7fb68ee](https://github.com/devsy-org/devsy-provider-gcloud/commit/7fb68ee20ddbcff48501c6c63deb3b13b966ca7f))
+
+## [1.2.21](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.20...v1.2.21) (2026-08-04)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.14.0 ([#77](https://github.com/devsy-org/devsy-provider-gcloud/issues/77)) ([9e8ec54](https://github.com/devsy-org/devsy-provider-gcloud/commit/9e8ec544d442365ddc042330216808d3ec8429f4))
+
+## [1.2.20](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.19...v1.2.20) (2026-08-03)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.13.0 ([#75](https://github.com/devsy-org/devsy-provider-gcloud/issues/75)) ([36e1fc0](https://github.com/devsy-org/devsy-provider-gcloud/commit/36e1fc04392f11fe283d2b710d175bf51aad0a52))
+
+## [1.2.19](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.18...v1.2.19) (2026-07-31)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.12.1 ([#73](https://github.com/devsy-org/devsy-provider-gcloud/issues/73)) ([55d6ca0](https://github.com/devsy-org/devsy-provider-gcloud/commit/55d6ca0ca188b81b30a3fbd34c0a81b4a61556df))
+
+## [1.2.18](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.17...v1.2.18) (2026-07-29)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.12.0 ([#70](https://github.com/devsy-org/devsy-provider-gcloud/issues/70)) ([d96d26d](https://github.com/devsy-org/devsy-provider-gcloud/commit/d96d26d353197bf30172bf69cd7599ac7cd3049d))
+
+## [1.2.17](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.16...v1.2.17) (2026-07-29)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.11.2 ([#68](https://github.com/devsy-org/devsy-provider-gcloud/issues/68)) ([35e000d](https://github.com/devsy-org/devsy-provider-gcloud/commit/35e000dbd886f6c65bb084155375edc5173fb8b4))
+
+## [1.2.16](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.15...v1.2.16) (2026-07-29)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.11.1 ([#65](https://github.com/devsy-org/devsy-provider-gcloud/issues/65)) ([c6ca6a2](https://github.com/devsy-org/devsy-provider-gcloud/commit/c6ca6a25e2d4a6069756007b22e63a0e7826e3ef))
+
+## [1.2.15](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.14...v1.2.15) (2026-07-29)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.291.0 ([#63](https://github.com/devsy-org/devsy-provider-gcloud/issues/63)) ([2e17793](https://github.com/devsy-org/devsy-provider-gcloud/commit/2e17793fb888985b1bb3b5c05993a7c0ca66a2e6))
+
+## [1.2.14](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.13...v1.2.14) (2026-07-28)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.11.0 ([#61](https://github.com/devsy-org/devsy-provider-gcloud/issues/61)) ([a63a724](https://github.com/devsy-org/devsy-provider-gcloud/commit/a63a7241b4e8bd6cfaad13f816782554b02e391f))
+
+## [1.2.13](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.12...v1.2.13) (2026-07-26)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.10.0 ([#59](https://github.com/devsy-org/devsy-provider-gcloud/issues/59)) ([aadedb4](https://github.com/devsy-org/devsy-provider-gcloud/commit/aadedb4c7075c58f37a023502fb6ccf60b8708b2))
+
+## [1.2.12](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.11...v1.2.12) (2026-07-22)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.290.0 ([#57](https://github.com/devsy-org/devsy-provider-gcloud/issues/57)) ([d8718cf](https://github.com/devsy-org/devsy-provider-gcloud/commit/d8718cf0b09d7e7be210e764ca6dc2056a08930f))
+
+## [1.2.11](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.10...v1.2.11) (2026-07-22)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.6.1 ([#55](https://github.com/devsy-org/devsy-provider-gcloud/issues/55)) ([176889f](https://github.com/devsy-org/devsy-provider-gcloud/commit/176889fffac6562eb741d1a4efb25c5c1272d031))
+
+## [1.2.10](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.9...v1.2.10) (2026-07-21)
+
+
+### Bug Fixes
+
+* **deps:** update module cloud.google.com/go/compute to v1.65.0 ([#53](https://github.com/devsy-org/devsy-provider-gcloud/issues/53)) ([9286484](https://github.com/devsy-org/devsy-provider-gcloud/commit/928648465add823cad487673aa501f76f6639f92))
+
+## [1.2.9](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.8...v1.2.9) (2026-07-19)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.289.0 ([#49](https://github.com/devsy-org/devsy-provider-gcloud/issues/49)) ([a31b647](https://github.com/devsy-org/devsy-provider-gcloud/commit/a31b64700117ab7466bb3d34b2e894b0ad47c61c))
+
+## [1.2.8](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.7...v1.2.8) (2026-07-18)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.5.1 ([#44](https://github.com/devsy-org/devsy-provider-gcloud/issues/44)) ([8539aed](https://github.com/devsy-org/devsy-provider-gcloud/commit/8539aed1d63a2bebd330fbac730bf1688a1472f2))
+
+## [1.2.7](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.6...v1.2.7) (2026-07-11)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/crypto to v0.54.0 ([#42](https://github.com/devsy-org/devsy-provider-gcloud/issues/42)) ([f069e46](https://github.com/devsy-org/devsy-provider-gcloud/commit/f069e4646b3a81bd27d77fb8a0eb9748586d5975))
+
+## [1.2.6](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.5...v1.2.6) (2026-07-11)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/googleapis/gax-go/v2 to v2.23.0 ([#40](https://github.com/devsy-org/devsy-provider-gcloud/issues/40)) ([f26f0db](https://github.com/devsy-org/devsy-provider-gcloud/commit/f26f0dbf90cefb5edc05ab418331503be5e2a871))
+
+## [1.2.5](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.4...v1.2.5) (2026-07-11)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/devsy-org/devsy to v1.3.1 ([#38](https://github.com/devsy-org/devsy-provider-gcloud/issues/38)) ([c04b202](https://github.com/devsy-org/devsy-provider-gcloud/commit/c04b2025a2f1b65726d7ccc23b1c526176e20dd3))
+
+## [1.2.4](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.3...v1.2.4) (2026-06-30)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.287.0 ([#36](https://github.com/devsy-org/devsy-provider-gcloud/issues/36)) ([498926e](https://github.com/devsy-org/devsy-provider-gcloud/commit/498926e1dafc1b83d2091ca2381eae8771b20380))
+
+## [1.2.3](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.2...v1.2.3) (2026-06-27)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.286.0 ([#27](https://github.com/devsy-org/devsy-provider-gcloud/issues/27)) ([e34a6e7](https://github.com/devsy-org/devsy-provider-gcloud/commit/e34a6e7bb085a51a4ec0c7f719dfe6389dcf04f0))
+
+## [1.2.2](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.1...v1.2.2) (2026-06-27)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/crypto to v0.53.0 ([#25](https://github.com/devsy-org/devsy-provider-gcloud/issues/25)) ([0d35428](https://github.com/devsy-org/devsy-provider-gcloud/commit/0d354284bba4f80c139094dc6df9937c85df9b5b))
+
+## [1.2.1](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.2.0...v1.2.1) (2026-06-27)
+
+
+### Bug Fixes
+
+* **deps:** update module cloud.google.com/go/compute to v1.64.0 ([#23](https://github.com/devsy-org/devsy-provider-gcloud/issues/23)) ([1a4760e](https://github.com/devsy-org/devsy-provider-gcloud/commit/1a4760e82ae619e5d1e699af1add59aa124b3c7d))
+
+## [1.2.0](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.1.1...v1.2.0) (2026-06-26)
+
+
+### Miscellaneous Chores
+
+* release 1.2.0 ([#18](https://github.com/devsy-org/devsy-provider-gcloud/issues/18)) ([eed4c96](https://github.com/devsy-org/devsy-provider-gcloud/commit/eed4c96c5839293265b37de19ade494a606cdf0d))
+
 ## [1.1.1](https://github.com/devsy-org/devsy-provider-gcloud/compare/v1.1.0...v1.1.1) (2026-06-25)
 
 
