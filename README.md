@@ -1,5 +1,7 @@
 # GCLOUD Provider for Devsy
 
+> Development has moved to [devsy-org/providers](https://github.com/devsy-org/providers/tree/main/gcloud). This repository only hosts releases. Open issues and pull requests there.
+
 This provider runs workspaces on [Google Cloud](https://cloud.google.com/) virtual machines.
 
 ## Getting started
